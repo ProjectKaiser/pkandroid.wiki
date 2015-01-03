@@ -1,0 +1,1 @@
+Welcome to the Android app for project kaiser wiki!
